@@ -14,3 +14,23 @@ Mission 4 Education and research (MUR project code P2022RFR8T, CUP J53D230173200
 For the repository layout, the metadata, the verticalized format and the translations, see the
 https://github.com/KIParla/Stra-ParlaTO#readme[README]. The module's differences from the
 shared conventions are listed in xref:transcription-conventions.adoc[Transcription conventions].
+
+[#metadata]
+== Metadata
+
+Metadata are in `metadata/participants.tsv` and `metadata/conversations.tsv`. The shared core, the derived fields and all values are described in xref:portal::metadata.adoc[KIParla metadata].
+
+In addition to the shared core, Stra-ParlaTO uses:
+
+[cols="1,2,4",options="header"]
+|===
+| File | Field | In this module
+
+| participants | `birth-region` | Region of birth; for participants born outside Italy, `estero:<country>`.
+| participants | `L1` | `italian`, `dialect`, `other`; the language is specified in English, e.g. `other:arabic`.
+| participants | `age-of-arrival-italy` | Age band at arrival in Italy (`00-05`, `06-10`, ...).
+| participants | `years-in-italy` | Years spent in Italy (`00-01`, `02-03`, ...), or `discontinuous`.
+| conversations | `collection-point` | `TO`.
+| conversations | `languages` | `italian`, plus `other` when foreign-language speech is present.
+| conversations | `community` | `moroccan`, `romanian`, `peruvian` (fourth letter of the conversation code).
+|===

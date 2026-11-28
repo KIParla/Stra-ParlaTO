@@ -51,35 +51,19 @@ Linear files in [`linear-enriched/`](./linear-enriched/) and [`linear-orthograph
 
 ## Metadata
 
-Each participant and each conversation are associated to a series of metadata, that can be found in the
-[`metadata/participants.tsv`](metadata/participants.tsv) and [`metadata/conversations.tsv`](metadata/conversations.tsv) files.
-Metadata is to be interpreted as follows:
+Metadata are in `metadata/participants.tsv` and `metadata/conversations.tsv`. The shared core, the derived fields and all values are described in the [KIParla metadata reference](https://kiparla.github.io/docs-site/portal/1.0/metadata.html).
 
-1. Participants metadata:
-	- `code`: unique anonymized identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `_`. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person. The `environment` tier (non-speech material and speech from external sources) is listed in the same way.
-	- `occupation`: occupation of the participant, according to [ISTAT categories](https://professioni.istat.it/). For more information see [occupation label](./occupation-levels.md)
-	- `gender`: either `M` for masculine or `F` for feminine
-	- `conversations`: semicolon-separated list of conversation codes the participant appears in
-	- `birth-region`: participant's country of birth (this module's participants are predominantly foreign-born, so — unlike other KIParla modules — actual countries are recorded here rather than Italian regions/`estero`)
-	- `age-range`: 5 years range including the participant's age
-	- `study-level`: highest completed level of education[^1]
-	- `mothertongue`: participant's first language(s)
-	- `age-of-arrival-italy`: age range at which the participant arrived in Italy
-	- `years-in-italy`: number of years (range) the participant has lived in Italy
+In addition to the shared core, Stra-ParlaTO uses:
 
-2. Conversations metadata:
-   - `code`: unique identifier for conversation
-   - `type`: type of interaction, either `free-conversation` or `semistructured-interview`
-   - `duration`: duration of the conversation, expressed in `hh:mm:ss` format
-   - `participants-number`: number of participants in the conversation
-   - `participants`: semicolon-separated list of the codes of the participants to that conversation
-   - `languages`: `italian` and/or `other`, depending on whether foreign-language speech is present
-   - `collection-point`: two-letter code of the collection area: `TO` for Turin for this module
-   - `year`: year of collection
-   - `unknown-participant`: `yes` if the conversation's transcription contains one or more unidentified-speaker placeholder tiers (`??`, `???`, `????`, ...), `no` otherwise
-   - `community`: migrant community the speakers belong to: `moroccan`, `romanian` or `peruvian` (corresponds to the fourth letter of the conversation code: `A`, `R`, `S`)
-
-[^1]: `foreign-diploma`, `liceo-diploma`, `middle-school`, `none`, `phd`, `primary-school`, `technical-vocational-diploma`, `university-degree`, `university-degree-ongoing`
+| File | Field | In this module |
+| --- | --- | --- |
+| participants | `birth-region` | Region of birth; for participants born outside Italy, `estero:<country>`. |
+| participants | `L1` | `italian`, `dialect`, `other`; the language is specified in English, e.g. `other:arabic`. |
+| participants | `age-of-arrival-italy` | Age band at arrival in Italy (`00-05`, `06-10`, ...). |
+| participants | `years-in-italy` | Years spent in Italy (`00-01`, `02-03`, ...), or `discontinuous`. |
+| conversations | `collection-point` | `TO`. |
+| conversations | `languages` | `italian`, plus `other` when foreign-language speech is present. |
+| conversations | `community` | `moroccan`, `romanian`, `peruvian` (fourth letter of the conversation code). |
 
 ## CSVW metadata
 
