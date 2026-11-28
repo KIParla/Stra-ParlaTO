@@ -22,25 +22,25 @@ the unit is in a code other than Italian, so the unit can start in Italian and s
 `#_` is written as a separate item followed by a space. When an overlap bracket opens at the same
 point, write `#_ [` — not `[#_`. The pipeline rewrites `#_word`, `word#_` and `[#_` accordingly.
 
-In the derived data every token after the marker gets `Variety=Other` and
-`Language=NO_ISO_CODE`. Pauses, non-verbal behaviour, anonymized names and `xxx` after the marker
+In the derived data every token after the marker gets `Code=Other` and
+`Language=NO_ISO_CODE` in `code_variation`. Pauses, non-verbal behaviour, anonymized names and `xxx` after the marker
 are not marked as non-Italian.
 
 === `#*word` — doubtful non-Italian token
 
 Placed before a single token that is *possibly* non-Italian or dialectal, when the transcriber is
-unsure. Derived as `Variety=Unassignable`.
+unsure. Derived as `Code=Unsure`.
 
 === `$word` — emerging or non-standard form
 
 Placed before a single token to mark a non-standard or emerging form. It is not code-switching.
-Derived as `Nonce=Yes` (a feature of the token, not a variety).
+Derived as `Nonce=Yes` (a feature of the token, not a code change).
 
 === `# ` at the start of a unit — unattributed code-switching
 
 A `#` followed by a space at the very start of a unit marks that the unit contains code-switching
 which cannot be attributed to specific words.
-Derived as `Variety=Unsure` on every token of the unit that has no marker of its own.
+Derived as `Code=Underspecified` on every token of the unit that has no marker of its own.
 
 === `<speaker>_trad` — translation tiers
 
