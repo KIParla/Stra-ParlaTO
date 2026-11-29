@@ -53,7 +53,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 11-2	PST211	11	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 11-3	PST211	11	3	pensare	pensare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 11-4	PST211	11	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-11-5	PST211	11	5	<quando>	quando	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+11-5	PST211	11	5	<quando>	quando	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 11-6	PST211	11	6	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 11-7	PST211	11	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 11-8	PST211	11	8	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=24.9525	_	_	_	_
@@ -324,9 +324,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 56-20	PST092	56	20	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 56-21	PST092	56	21	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 56-22	PST092	56	22	stessimo	stessimo	_	_	_	_	_	linguistic	_	_	_	End=111.14	_	_	_	_
-57-0	PST092	57	0	<portando	portando	_	_	_	_	_	linguistic	_	_	_	Begin=111.36	_	Slow=0-8(0)	_	_
-57-1	PST092	57	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Slow=0-4(0)	_	_
-57-2	PST092	57	2	interno>	interno	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+57-0	PST092	57	0	<portando	portando	_	_	_	_	_	linguistic	_	_	_	Begin=111.36	_	Slow=0-8	_	_
+57-1	PST092	57	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Slow=0-4	_	_
+57-2	PST092	57	2	interno>	interno	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 57-3	PST092	57	3	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-4	PST092	57	4	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 57-5	PST092	57	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

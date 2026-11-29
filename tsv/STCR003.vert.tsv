@@ -122,8 +122,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 27-0	PST092	27	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=62.17|End=62.75	_	_	_	_
 28-0	PST086	28	0	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=63.04	_	_	_	_
 28-1	PST086	28	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-28-2	PST086	28	2	>va	va	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-28-3	PST086	28	3	ben[e<]	bene	_	_	_	_	_	linguistic	_	_	_	End=63.79	_	Fast=0-4(0)	_	3-4(5)
+28-2	PST086	28	2	>va	va	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+28-3	PST086	28	3	ben[e<]	bene	_	_	_	_	_	linguistic	_	_	_	End=63.79	_	Fast=0-4	_	3-4(5)
 29-0	PST203	29	0	[chia]ro	chiaro	_	_	_	_	_	linguistic	_	_	_	Begin=63.61	_	_	_	0-4(5)
 29-1	PST203	29	1	raga	raga	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 29-2	PST203	29	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -428,7 +428,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 83-5	PST087	83	5	conta	conta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 83-6	PST087	83	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 83-7	PST087	83	7	è:	è	_	_	_	_	_	linguistic	_	_	_	End=176.22	0x1	_	_	_
-84-0	PST092	84	0	>va(bb)è<	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=176.64	_	Fast=0-5(0)	2-4(1)	_
+84-0	PST092	84	0	>va(bb)è<	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=176.64	_	Fast=0-5	2-4(1)	_
 84-1	PST092	84	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 84-2	PST092	84	2	iniziamo	iniziamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 84-3	PST092	84	3	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -638,9 +638,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 122-8	PST086	122	8	ballare	ballare	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 122-9	PST086	122	9	#xxxx	xxxx	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 122-10	PST086	122	10	no?	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Intonation=Rising	_	_	_	_	_
-122-11	PST086	122	11	>io	io	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2(0)	_	_
-122-12	PST086	122	12	me	me	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2(0)	_	_
-122-13	PST086	122	13	lo<	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2(0)	_	_
+122-11	PST086	122	11	>io	io	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2	_	_
+122-12	PST086	122	12	me	me	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2	_	_
+122-13	PST086	122	13	lo<	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2	_	_
 122-14	PST086	122	14	tipo	tipo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 122-15	PST086	122	15	che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 122-16	PST086	122	16	in	in	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -1322,8 +1322,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 221-1	PST087	221	1	tipo:::	tipo	_	_	_	_	_	linguistic	_	_	_	End=493.15	3x3	_	_	_
 222-0	PST092	222	0	lo	lo	_	_	_	_	_	linguistic	_	_	_	Begin=493.975	_	_	_	_
 222-1	PST092	222	1	spettacolo	spettacolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-222-2	PST092	222	2	>secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-222-3	PST092	222	3	me<	me	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+222-2	PST092	222	2	>secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+222-3	PST092	222	3	me<	me	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 222-4	PST092	222	4	bisognerebbe	bisognerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 222-5	PST092	222	5	farlo	farlo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 222-6	PST092	222	6	tipo	tipo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -3332,8 +3332,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 583-11	PST092	583	11	#doamna	doamna	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 583-12	PST092	583	12	@ecaterina	@ecaterina	_	_	_	_	_	anonymized	_	ContainsVariation=Yes	Anonymized=Yes	_	_	_	_	_
 583-13	PST092	583	13	ha	ha	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
-583-14	PST092	583	14	>due	due	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3(0)	_	_
-583-15	PST092	583	15	microfoni<	microfoni	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	End=1196.892	_	Fast=0-9(0)	_	_
+583-14	PST092	583	14	>due	due	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3	_	_
+583-15	PST092	583	15	microfoni<	microfoni	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	End=1196.892	_	Fast=0-9	_	_
 585-0	PST092	585	0	possiamo	possiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1197.433	_	_	_	_
 585-1	PST092	585	1	prenderli,	prenderli	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1198.241	_	_	_	_
 586-0	PST087	586	0	due	due	_	_	_	_	_	linguistic	_	_	_	Begin=1198.097	_	_	_	_
@@ -4520,8 +4520,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 793-12	PST203	793	12	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 793-13	PST203	793	13	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 793-14	PST203	793	14	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-793-15	PST203	793	15	>tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-793-16	PST203	793	16	hai<	hai	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+793-15	PST203	793	15	>tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+793-16	PST203	793	16	hai<	hai	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 793-17	PST203	793	17	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 793-18	PST203	793	18	telecamera	telecamera	_	_	_	_	_	linguistic	_	_	_	End=1613.866	_	_	_	_
 794-0	PST203	794	0	prima	prima	_	_	_	_	_	linguistic	_	_	_	Begin=1614.591	_	_	_	_
@@ -4772,7 +4772,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 829-1	PST087	829	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 829-2	PST087	829	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 829-3	PST087	829	3	solito	solito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-829-4	PST087	829	4	>faccio<	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+829-4	PST087	829	4	>faccio<	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 829-5	PST087	829	5	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 829-6	PST087	829	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 829-7	PST087	829	7	orizzontale	orizzontale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

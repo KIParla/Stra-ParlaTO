@@ -423,7 +423,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 110-0	PST108	110	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=157.397|End=160.736	_	_	_	_
 111-0	PST217	111	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=157.397|End=160.736	_	_	_	_
 112-0	PST217	112	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=161.146	0x2	_	_	_
-112-1	PST217	112	1	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	End=162.186	_	Fast=0-5(0)	_	_
+112-1	PST217	112	1	>vabbè<	vabbè	_	_	_	_	_	linguistic	_	_	_	End=162.186	_	Fast=0-5	_	_
 113-0	PST217	113	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=162.477	_	_	_	_
 113-1	PST217	113	1	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 113-2	PST217	113	2	((ridendo))	((ridendo))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=163.357	_	_	_	_
@@ -2920,8 +2920,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 875-4	PST108	875	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 875-5	PST108	875	5	famiglia	famiglia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 875-6	PST108	875	6	qua:,	qua	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1316.256	2x1	_	_	_
-876-0	PST217	876	0	[>anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=1313.789	_	Fast=0-5(0)	_	0-5(169)
-876-1	PST217	876	1	se<]	se	_	_	_	_	_	linguistic	_	_	_	End=1314.289	_	Fast=0-2(0)	_	0-2(169)
+876-0	PST217	876	0	[>anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=1313.789	_	Fast=0-5	_	0-5(169)
+876-1	PST217	876	1	se<]	se	_	_	_	_	_	linguistic	_	_	_	End=1314.289	_	Fast=0-2	_	0-2(169)
 877-0	PST108	877	0	vai	vai	_	_	_	_	_	linguistic	_	_	_	Begin=1317.789	_	_	_	_
 877-1	PST108	877	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 877-2	PST108	877	2	studia:re	studiare	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
@@ -4297,8 +4297,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1286-3	PST217	1286	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1286-4	PST217	1286	4	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1286-5	PST217	1286	5	bu:ia	buia	_	_	_	_	_	linguistic	_	_	_	End=2031.404	1x1	_	_	_
-1287-0	PST217	1287	0	>loro	loro	_	_	_	_	_	linguistic	_	_	_	Begin=2033.628	_	Fast=0-4(0)	_	_
-1287-1	PST217	1287	1	due<	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-3(0)	_	_
+1287-0	PST217	1287	0	>loro	loro	_	_	_	_	_	linguistic	_	_	_	Begin=2033.628	_	Fast=0-4	_	_
+1287-1	PST217	1287	1	due<	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-3	_	_
 1287-2	PST217	1287	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 1287-3	PST217	1287	3	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1287-4	PST217	1287	4	rifaccio	rifaccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

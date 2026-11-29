@@ -431,10 +431,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 188-0	PST118	188	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=248.81	0x2	_	_	_
 188-1	PST118	188	1	@massimo::	@massimo	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=250.32	7x2	_	_	_
 189-0	PST119	189	0	bon	bon	_	_	_	_	_	linguistic	_	_	_	Begin=252.71	_	_	_	_
-189-1	PST119	189	1	>ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-189-2	PST119	189	2	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-189-3	PST119	189	3	dimentica~	dimentica~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-10(0)	_	_
-189-4	PST119	189	4	[dimentica]ta<	dimenticata	_	_	_	_	_	linguistic	_	_	_	End=254.7	_	Fast=0-11(0)	_	0-9(47)
+189-1	PST119	189	1	>ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+189-2	PST119	189	2	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+189-3	PST119	189	3	dimentica~	dimentica~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-10	_	_
+189-4	PST119	189	4	[dimentica]ta<	dimenticata	_	_	_	_	_	linguistic	_	_	_	End=254.7	_	Fast=0-11	_	0-9(47)
 190-0	PST118	190	0	[e:h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=254.03|End=254.64	0x1	_	_	0-2(47)
 191-0	PST120	191	0	#face?	face	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Rising	Begin=254.915|End=255.515	_	_	_	_
 193-0	PST118	193	0	ingegneria,	ingegneria	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=256.69|End=257.68	_	_	_	_
@@ -1249,9 +1249,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 494-1	PST119	494	1	una	una	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 494-2	PST119	494	2	[strada	strada	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	0-6(?)
 494-3	PST119	494	3	#odată:]	odată	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=748.07	4x1	_	_	0-6(?)
-496-0	PST119	496	0	>domani	domani	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=748.805	_	Fast=0-6(0)	_	_
-496-1	PST119	496	1	c'	c'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
-496-2	PST119	496	2	è<	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-1(0)	_	_
+496-0	PST119	496	0	>domani	domani	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=748.805	_	Fast=0-6	_	_
+496-1	PST119	496	1	c'	c'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	SpaceAfter=No	_	_	Fast=0-2	_	_
+496-2	PST119	496	2	è<	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-1	_	_
 496-3	PST119	496	3	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 496-4	PST119	496	4	(#mai	mai	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	0-4(0)	_
 496-5	PST119	496	5	#tare)	tare	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=750.075	_	_	0-5(0)	_
@@ -2538,8 +2538,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 931-13	PST120	931	13	de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1374.635	_	_	_	_
 933-0	PST120	933	0	#_ de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1374.86	_	_	_	_
 933-1	PST120	933	1	crescut	crescut	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1375.94	_	_	_	_
-935-0	PST119	935	0	>mamma	mamma	_	_	_	_	_	linguistic	_	_	_	Begin=1376.423	_	Fast=0-5(0)	_	_
-935-1	PST119	935	1	mia<	mia	_	_	_	_	_	linguistic	_	_	_	End=1377.32	_	Fast=0-3(0)	_	_
+935-0	PST119	935	0	>mamma	mamma	_	_	_	_	_	linguistic	_	_	_	Begin=1376.423	_	Fast=0-5	_	_
+935-1	PST119	935	1	mia<	mia	_	_	_	_	_	linguistic	_	_	_	End=1377.32	_	Fast=0-3	_	_
 936-0	PST120	936	0	#_ și	și	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1379.144	_	_	_	_
 936-1	PST120	936	1	s~	s~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Interrupted=Yes	_	_	_	_	_
 936-2	PST120	936	2	sunt	sunt	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_

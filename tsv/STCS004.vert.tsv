@@ -829,14 +829,14 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 202-2	PST213	202	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 202-3	PST213	202	3	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 202-4	PST213	202	4	trovato?	trovato	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=275.917	_	_	_	_
-203-0	PST098	203	0	#_ >cuando	cuando	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=275.989	_	_	_	_
-203-1	PST098	203	1	el	el	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-2	PST098	203	2	se	se	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-3	PST098	203	3	fué	fué	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-4	PST098	203	4	cuando	cuando	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-5	PST098	203	5	llegamos	llegamos	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-6	PST098	203	6	al	al	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-203-7	PST098	203	7	hospital<	hospital	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	_	_	_	_
+203-0	PST098	203	0	#_ >cuando	cuando	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=275.989	_	Fast=0-6	_	_
+203-1	PST098	203	1	el	el	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+203-2	PST098	203	2	se	se	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+203-3	PST098	203	3	fué	fué	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-3	_	_
+203-4	PST098	203	4	cuando	cuando	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-6	_	_
+203-5	PST098	203	5	llegamos	llegamos	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-8	_	_
+203-6	PST098	203	6	al	al	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+203-7	PST098	203	7	hospital<	hospital	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	_	Fast=0-8	_	_
 203-8	PST098	203	8	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 203-9	PST098	203	9	estaba	estaba	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 203-10	PST098	203	10	toda:	toda	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	3x1	_	_	_
@@ -2248,11 +2248,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 521-11	PST213	521	11	quando:	quando	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x1	_	_	_
 521-12	PST213	521	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 521-13	PST213	521	13	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=834.336	_	_	_	_
-522-0	PST213	522	0	>°quando	quando	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=835.266	_	Fast=0-6(0)	_	_
-522-1	PST213	522	1	sono	sono	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-4(0)	_	_
-522-2	PST213	522	2	in	in	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-2(0)	_	_
-522-3	PST213	522	3	quella	quella	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-6(0)	_	_
-522-4	PST213	522	4	posizione°<	posizione	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-9(0)	_	_
+522-0	PST213	522	0	>°quando	quando	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=835.266	_	Fast=0-6	_	_
+522-1	PST213	522	1	sono	sono	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-4	_	_
+522-2	PST213	522	2	in	in	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-2	_	_
+522-3	PST213	522	3	quella	quella	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-6	_	_
+522-4	PST213	522	4	posizione°<	posizione	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-9	_	_
 522-5	PST213	522	5	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 522-6	PST213	522	6	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 522-7	PST213	522	7	capisci	capisci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

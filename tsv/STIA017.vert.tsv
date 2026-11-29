@@ -279,9 +279,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 91-2	PST088	91	2	avevo:	avevo	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 91-3	PST088	91	3	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 91-4	PST088	91	4	documenti	documenti	_	_	_	_	_	linguistic	_	_	_	End=137.75	_	_	_	_
-92-0	PST203	92	0	>mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=137.9	_	Fast=0-2(0)	_	_
-92-1	PST203	92	1	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-92-2	PST203	92	2	mh<	mh	_	_	_	_	_	linguistic	_	_	_	End=138.69	_	Fast=0-2(0)	_	_
+92-0	PST203	92	0	>mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=137.9	_	Fast=0-2	_	_
+92-1	PST203	92	1	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+92-2	PST203	92	2	mh<	mh	_	_	_	_	_	linguistic	_	_	_	End=138.69	_	Fast=0-2	_	_
 93-0	PST088	93	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=139.63|End=140.3	0x3	_	_	_
 94-0	PST088	94	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=140.72	_	_	_	_
 94-1	PST088	94	1	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5394,8 +5394,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1376-3	PST088	1376	3	renda	renda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1376-4	PST088	1376	4	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1376-5	PST088	1376	5	lode	lode	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1376-6	PST088	1376	6	>pace	pace	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1376-7	PST088	1376	7	benedizione<	benedizione	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11(0)	_	_
+1376-6	PST088	1376	6	>pace	pace	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1376-7	PST088	1376	7	benedizione<	benedizione	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-11	_	_
 1376-8	PST088	1376	8	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1376-9	PST088	1376	9	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1376-10	PST088	1376	10	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

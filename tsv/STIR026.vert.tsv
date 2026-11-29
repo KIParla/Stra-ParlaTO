@@ -2291,9 +2291,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 364-10	PST060	364	10	aumentare	aumentare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 364-11	PST060	364	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 364-12	PST060	364	12	grado	grado	_	_	_	_	_	linguistic	_	_	_	End=788.78	_	_	_	_
-365-0	PST060	365	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=789.38	_	Fast=0-1(0)	_	_
-365-1	PST060	365	1	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-365-2	PST060	365	2	quanto<	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+365-0	PST060	365	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=789.38	_	Fast=0-1	_	_
+365-1	PST060	365	1	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+365-2	PST060	365	2	quanto<	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 365-3	PST060	365	3	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 365-4	PST060	365	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 365-5	PST060	365	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -735,8 +735,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 188-0	PST041	188	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=329.25	_	_	_	_
 188-1	PST041	188	1	così.	così	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=329.80949999999996	_	_	_	_
 189-0	PST213	189	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=329.80949999999996|End=330.163	_	_	_	_
-190-0	PST213	190	0	[>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=330.233	_	Fast=0-1(0)	_	0-1(37)
-190-1	PST213	190	1	quindi<]	quindi	_	_	_	_	_	linguistic	_	_	_	End=330.755	_	Fast=0-6(0)	_	0-6(37)
+190-0	PST213	190	0	[>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=330.233	_	Fast=0-1	_	0-1(37)
+190-1	PST213	190	1	quindi<]	quindi	_	_	_	_	_	linguistic	_	_	_	End=330.755	_	Fast=0-6	_	0-6(37)
 191-0	PST212	191	0	[quindi::]	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=330.239|End=331.347	5x2	_	_	0-6(?)
 192-0	PST213	192	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=330.924	_	_	_	0-2(38)
 192-1	PST213	192	1	scu~]	scu~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=331.37	_	_	_	0-4(38)
@@ -925,8 +925,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 237-3	PST041	237	3	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-4	PST041	237	4	volti	volti	_	_	_	_	_	linguistic	_	_	_	End=415.749	_	_	_	_
 238-0	PST041	238	0	parla,	parla	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=416.021|End=416.728	_	_	_	_
-239-0	PST041	239	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=417.804	_	Fast=0-1(0)	_	_
-239-1	PST041	239	1	dice<	dice	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+239-0	PST041	239	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=417.804	_	Fast=0-1	_	_
+239-1	PST041	239	1	dice<	dice	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 239-2	PST041	239	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 239-3	PST041	239	3	o::h	oh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 239-4	PST041	239	4	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

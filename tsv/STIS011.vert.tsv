@@ -391,7 +391,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 67-2	PST066	67	2	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 67-3	PST066	67	3	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 67-4	PST066	67	4	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-67-5	PST066	67	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+67-5	PST066	67	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 67-6	PST066	67	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 67-7	PST066	67	7	accogliamo	accogliamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 67-8	PST066	67	8	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -479,7 +479,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 74-12	PST066	74	12	che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 74-13	PST066	74	13	aspettiamo	aspettiamo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	_	_	_
 74-14	PST066	74	14	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-74-15	PST066	74	15	>cioè<	cioè	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4(0)	_	_
+74-15	PST066	74	15	>cioè<	cioè	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4	_	_
 74-16	PST066	74	16	è	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 74-17	PST066	74	17	un	un	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 74-18	PST066	74	18	punto	punto	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_

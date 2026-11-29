@@ -163,8 +163,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 61-4	PST223	61	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 61-5	PST223	61	5	italia?	italia	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=130.52	_	_	_	_
 62-0	PST078	62	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=131.11	_	_	_	_
-62-1	PST078	62	1	>arrivata	arrivata	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
-62-2	PST078	62	2	italia<	italia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+62-1	PST078	62	1	>arrivata	arrivata	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
+62-2	PST078	62	2	italia<	italia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 62-3	PST078	62	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 62-4	PST078	62	4	venuta	venuta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 62-5	PST078	62	5	una:	una	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
@@ -376,8 +376,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 111-2	PST078	111	2	e	e	_	_	_	_	_	linguistic	_	_	_	End=260.08	_	_	_	_
 112-0	PST078	112	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=260.92|End=261.73	0x2	_	_	_
 113-0	PST078	113	0	forse	forse	_	_	_	_	_	linguistic	_	_	_	Begin=261.89|End=262.39	_	_	_	_
-114-0	PST078	114	0	<otto	otto	_	_	_	_	_	linguistic	_	_	_	Begin=262.7	_	Slow=0-4(0)	_	_
-114-1	PST078	114	1	anni>,	anni	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=264.39	_	Slow=0-4(0)	_	_
+114-0	PST078	114	0	<otto	otto	_	_	_	_	_	linguistic	_	_	_	Begin=262.7	_	Slow=0-4	_	_
+114-1	PST078	114	1	anni>,	anni	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=264.39	_	Slow=0-4	_	_
 115-0	PST078	115	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=265.27|End=265.65	0x1	_	_	_
 116-0	PST078	116	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=266.46	0x2	_	_	_
 116-1	PST078	116	1	sette	sette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -453,9 +453,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 135-6	PST078	135	6	dicono:	dicono	_	_	_	_	_	linguistic	_	_	_	End=314.31	5x1	_	_	_
 136-0	PST078	136	0	riuscita	riuscita	_	_	_	_	_	linguistic	_	_	_	Begin=315.26	_	_	_	_
 136-1	PST078	136	1	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=316.41	_	_	_	_
-137-0	PST078	137	0	>permesso	permesso	_	_	_	_	_	linguistic	_	_	_	Begin=317.76	_	Fast=0-8(0)	_	_
-137-1	PST078	137	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-137-2	PST078	137	2	soggiorno<	soggiorno	_	_	_	_	_	linguistic	_	_	_	End=319.0	_	Fast=0-9(0)	_	_
+137-0	PST078	137	0	>permesso	permesso	_	_	_	_	_	linguistic	_	_	_	Begin=317.76	_	Fast=0-8	_	_
+137-1	PST078	137	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+137-2	PST078	137	2	soggiorno<	soggiorno	_	_	_	_	_	linguistic	_	_	_	End=319.0	_	Fast=0-9	_	_
 138-0	PST078	138	0	adesso?	adesso	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=320.88|End=321.51	_	_	_	_
 139-0	PST078	139	0	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=322.0|End=322.94	0x1	_	_	_
 140-0	PST078	140	0	grazie	grazie	_	_	_	_	_	linguistic	_	_	_	Begin=323.18	_	_	_	_
