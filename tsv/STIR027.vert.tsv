@@ -4672,7 +4672,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 897-3	PST077	897	3	a::	a	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 897-4	PST077	897	4	livello	livello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 897-5	PST077	897	5	internazionale	internazionale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-897-6	PST077	897	6	<molto>	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
+897-6	PST077	897	6	<molto>	molto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
 897-7	PST077	897	7	alta	alta	_	_	_	_	_	linguistic	_	_	_	End=1971.481	_	_	_	_
 898-0	PST082	898	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1972.21	_	_	_	_
 898-1	PST082	898	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1972.56	_	_	_	_
@@ -4856,7 +4856,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 936-3	PST077	936	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 936-4	PST077	936	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 936-5	PST077	936	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-936-6	PST077	936	6	>quando<	quando	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+936-6	PST077	936	6	>quando<	quando	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 936-7	PST077	936	7	si:::	si	_	_	_	_	_	linguistic	_	_	_	End=2045.105	1x3	_	_	_
 937-0	PST077	937	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2046.02	_	_	_	_
 937-1	PST077	937	1	riescono	riescono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4979,7 +4979,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 961-6	PST077	961	6	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 961-7	PST077	961	7	perché.	perché	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2092.24	_	_	_	_
 962-0	PST082	962	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2090.05|End=2091.806	_	_	_	_
-963-0	PST077	963	0	>non<	non	_	_	_	_	_	linguistic	_	_	_	Begin=2092.73	_	Fast=0-3(0)	_	_
+963-0	PST077	963	0	>non<	non	_	_	_	_	_	linguistic	_	_	_	Begin=2092.73	_	Fast=0-3	_	_
 963-1	PST077	963	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	End=2093.05	_	_	_	_
 964-0	PST077	964	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=2093.79	_	_	_	_
 964-1	PST077	964	1	piccoli	piccoli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -873,7 +873,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 224-2	PST007	224	2	#*de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE	_	_	_	_	_	_
 224-3	PST007	224	3	studio:	studio	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	End=390.854	5x1	_	_	_
 225-0	PST201	225	0	sì:	sì	_	_	_	_	_	linguistic	_	_	_	Begin=390.924|End=391.446	1x1	_	_	_
-226-0	PST007	226	0	°<cin:que>	cinque	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Volume=Low	Begin=391.59	2x1	Slow=0-6(0)	_	_
+226-0	PST007	226	0	°<cin:que>	cinque	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Volume=Low	Begin=391.59	2x1	Slow=0-6	_	_
 226-1	PST007	226	1	anni	anni	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Volume=Low	_	_	_	_	_
 226-2	PST007	226	2	#*de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE	Volume=Low	_	_	_	_	_
 226-3	PST007	226	3	studio,°	studio	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Intonation=WeaklyRising|Volume=Low	End=392.881	_	_	_	_
@@ -1204,7 +1204,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 308-0	PST008	308	0	#_ for	for	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=516.65	_	_	_	_
 308-1	PST008	308	1	example	example	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 308-2	PST008	308	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	ContainsVariation=Yes	_	End=518.387	_	_	_	_
-309-0	PST008	309	0	<quando>	quando	_	_	_	_	_	linguistic	_	_	_	Begin=518.71	_	Slow=0-6(0)	_	_
+309-0	PST008	309	0	<quando>	quando	_	_	_	_	_	linguistic	_	_	_	Begin=518.71	_	Slow=0-6	_	_
 309-1	PST008	309	1	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 309-2	PST008	309	2	ieri:,	ieri	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=520.313	3x1	_	_	_
 310-0	PST008	310	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=520.55	_	_	_	_
@@ -1673,8 +1673,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 423-13	PST007	423	13	#y:	y	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=700.439	0x1	_	_	_
 424-0	PST007	424	0	tanti	tanti	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=701.104	_	_	_	_
 424-1	PST007	424	1	cosa	cosa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
-424-2	PST007	424	2	>per	per	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3(0)	_	_
-424-3	PST007	424	3	#por<	por	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-4(0)	_	_
+424-2	PST007	424	2	>per	per	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3	_	_
+424-3	PST007	424	3	#por<	por	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-3	_	_
 424-4	PST007	424	4	mangiare	mangiare	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 424-5	PST007	424	5	la::	la	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	1x2	_	_	_
 424-6	PST007	424	6	la	la	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -2251,7 +2251,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 561-0	PST201	561	0	da::	da	_	_	_	_	_	linguistic	_	_	_	Begin=927.73	1x2	_	_	_
 561-1	PST201	561	1	cinque	cinque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 561-2	PST201	561	2	anni:,	anni	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=929.135	3x1	_	_	_
-562-0	PST007	562	0	<cinque>	cinque	_	_	_	_	_	linguistic	_	_	_	Begin=929.3	_	Slow=0-6(0)	_	_
+562-0	PST007	562	0	<cinque>	cinque	_	_	_	_	_	linguistic	_	_	_	Begin=929.3	_	Slow=0-6	_	_
 562-1	PST007	562	1	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 562-2	PST007	562	2	to[rino:],	torino	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=930.607	5x1	_	_	2-6(120)
 563-0	PST008	563	0	[a:h],	ah	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Intonation=WeaklyRising|PauseAfter=Yes	Begin=930.26	0x1	_	_	0-2(120)
@@ -2456,8 +2456,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 619-1	PST007	619	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 619-2	PST007	619	2	giorni	giorni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 619-3	PST007	619	3	a::	a	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-619-4	PST007	619	4	>quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-619-5	PST007	619	5	che<	che	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-3(0)	_	_
+619-4	PST007	619	4	>quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+619-5	PST007	619	5	che<	che	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-3	_	_
 619-6	PST007	619	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 619-7	PST007	619	7	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 619-8	PST007	619	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2691,7 +2691,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 662-6	PST008	662	6	noi	noi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 662-7	PST008	662	7	lo	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 662-8	PST008	662	8	chiamiamo	chiamiamo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
-662-9	PST008	662	9	#<choclo:>	choclo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1090.098	5x1	Slow=1-7(0)	_	_
+662-9	PST008	662	9	#<choclo:>	choclo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1090.098	5x1	Slow=0-6	_	_
 663-0	PST201	663	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1090.22|End=1090.775	_	_	_	2-4(153)
 664-0	PST008	664	0	[co]me:	come	_	_	_	_	_	linguistic	_	_	_	Begin=1090.59	3x1	_	_	0-2(153)
 664-1	PST008	664	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3155,7 +3155,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 776-10	PST008	776	10	sì	sì	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 776-11	PST008	776	11	è:	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	0x1	_	_	_
 776-12	PST008	776	12	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-776-13	PST008	776	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4(0)	_	_
+776-13	PST008	776	13	>cioè<	cioè	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4	_	_
 776-14	PST008	776	14	apro	apro	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 776-15	PST008	776	15	la	la	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 776-16	PST008	776	16	porta	porta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -3644,7 +3644,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 892-0	PST007	892	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1453.57|End=1454.36	_	_	_	_
 893-0	PST201	893	0	oka:y	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1453.68	2x1	_	_	_
 893-1	PST201	893	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1454.672	_	_	_	_
-894-0	PST008	894	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1454.36	_	Fast=0-4(0)	_	_
+894-0	PST008	894	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1454.36	_	Fast=0-4	_	_
 894-1	PST008	894	1	tutte:	tutte	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 894-2	PST008	894	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1455.1	_	_	_	_
 895-0	PST007	895	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1455.111	0x1	_	_	_
@@ -3962,8 +3962,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 966-1	PST008	966	1	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 966-2	PST008	966	2	[cen~	cen~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_
 966-3	PST008	966	3	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-966-4	PST008	966	4	<#o[cho]	ocho	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Slow=0-5(0)	_	_
-966-5	PST008	966	5	cento.>]	cento	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Intonation=Falling	End=1573.504	_	Slow=0-5(0)	_	_
+966-4	PST008	966	4	<#o[cho]	ocho	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Slow=0-4	_	_
+966-5	PST008	966	5	cento.>]	cento	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Intonation=Falling	End=1573.504	_	Slow=0-5	_	_
 967-0	PST201	967	0	[otto,	otto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1571.732	_	_	_	_
 967-1	PST201	967	1	cent[o:]]	cento	_	_	_	_	_	linguistic	_	_	_	End=1572.727	4x1	_	_	_
 968-0	PST007	968	0	[[o(t)]to:ce:nto]	ottocento	_	_	_	_	_	linguistic	_	_	_	Begin=1572.55	3x1,5x1	_	1-2(0)	_
@@ -4821,7 +4821,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1203-2	PST008	1203	2	qua:	qua	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 1203-3	PST008	1203	3	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 1203-4	PST008	1203	4	le	le	_	_	_	_	_	linguistic	_	_	_	End=1925.707	_	_	_	_
-1204-0	PST008	1204	0	(>cioè:<)	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1926.213	3x1	Fast=0-4(0)	0-4(0)	_
+1204-0	PST008	1204	0	(>cioè:<)	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1926.213	3x1	Fast=0-4	0-4(0)	_
 1204-1	PST008	1204	1	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1204-2	PST008	1204	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1204-3	PST008	1204	3	capo:	capo	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -5769,8 +5769,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1471-9	PST008	1471	9	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1471-10	PST008	1471	10	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1471-11	PST008	1471	11	è	è	_	_	_	_	_	linguistic	_	_	_	End=2316.933	_	_	_	_
-1472-0	PST007	1472	0	#_ >no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=2316.932	_	_	_	_
-1472-1	PST007	1472	1	es<	es	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
+1472-0	PST007	1472	0	#_ >no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=2316.932	_	Fast=0-2	_	_
+1472-1	PST007	1472	1	es<	es	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
 1472-2	PST007	1472	2	cómo	cómo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 1472-3	PST007	1472	3	el	el	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 1472-4	PST007	1472	4	de[sierto:,]	desierto	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=WeaklyRising|PauseAfter=Yes	_	7x1	_	_	2-8(340)
@@ -5880,7 +5880,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1499-4	PST201	1499	4	stata::	stata	_	_	_	_	_	linguistic	_	_	_	End=2352.031	4x2	_	_	_
 1500-0	PST201	1500	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=2352.472	_	_	_	_
 1500-1	PST201	1500	1	vienna:,	vienna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2353.257	5x1	_	_	_
-1501-0	PST007	1501	0	<vienna:>?	vienna	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=2353.755|End=2354.462	5x1	Slow=0-6(0)	_	_
+1501-0	PST007	1501	0	<vienna:>?	vienna	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=2353.755|End=2354.462	5x1	Slow=0-6	_	_
 1502-0	PST008	1502	0	vi[enna:,	vienna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	Begin=2354.601	5x1	_	_	2-6(349)
 1502-1	PST008	1502	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(349)
 1502-2	PST008	1502	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(349)
@@ -5901,7 +5901,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1506-0	PST007	1506	0	a:h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=2358.026	0x1	_	_	_
 1506-1	PST007	1506	1	[in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(351)
 1506-2	PST007	1506	2	austria:]:	austria	_	_	_	_	_	linguistic	_	_	_	End=2359.305	6x2	_	_	0-7(351)
-1507-0	PST008	1507	0	[<austria:>]	austria	_	_	_	_	_	linguistic	_	_	_	Begin=2358.196|End=2359.235	6x1	Slow=0-7(0)	_	0-7(351)
+1507-0	PST008	1507	0	[<austria:>]	austria	_	_	_	_	_	linguistic	_	_	_	Begin=2358.196|End=2359.235	6x1	Slow=0-7	_	0-7(351)
 1508-0	PST008	1508	0	°vienna,°	vienna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	Begin=2360.349|End=2360.832	_	_	_	_
 1509-0	PST201	1509	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=2361.663	_	_	_	_
 1509-1	PST201	1509	1	gre:cia	grecia	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
@@ -5943,7 +5943,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1518-1	PST008	1518	1	figo:	figo	_	_	_	_	_	linguistic	_	_	_	End=2375.561	3x1	_	_	_
 1519-0	PST007	1519	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2377.914	_	_	_	_
 1519-1	PST007	1519	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1519-2	PST007	1519	2	<aus:tria:>	austria	_	_	_	_	_	linguistic	_	_	_	End=2379.105	2x1,6x1	Slow=0-7(0)	_	_
+1519-2	PST007	1519	2	<aus:tria:>	austria	_	_	_	_	_	linguistic	_	_	_	End=2379.105	2x1,6x1	Slow=0-7	_	_
 1520-0	PST007	1520	0	dobbiamo	dobbiamo	_	_	_	_	_	linguistic	_	_	_	Begin=2379.527	_	_	_	_
 1520-1	PST007	1520	1	andare:,	andare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	5x1	_	_	_
 1520-2	PST007	1520	2	au:stria	austria	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_

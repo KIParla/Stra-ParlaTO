@@ -571,7 +571,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 160-0	PST107	160	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=266.56	_	_	_	_
 160-1	PST107	160	1	(come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
 160-2	PST107	160	2	come)	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
-160-3	PST107	160	3	<taghazout>	taghazout	_	_	_	_	_	linguistic	_	_	_	End=268.72	_	Slow=0-9(0)	_	_
+160-3	PST107	160	3	<taghazout>	taghazout	_	_	_	_	_	linguistic	_	_	_	End=268.72	_	Slow=0-9	_	_
 161-0	PST108	161	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=268.721|End=269.16	_	_	_	_
 162-0	PST217	162	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=269.16|End=269.65	_	_	_	_
 163-0	PST108	163	0	taghazout	taghazout	_	_	_	_	_	linguistic	_	_	_	Begin=269.65|End=270.519	_	_	_	_
@@ -1890,7 +1890,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 516-1	PST217	516	1	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 516-2	PST217	516	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 516-3	PST217	516	3	lingua	lingua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-516-4	PST217	516	4	<berbera>?	berbera	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=872.64	_	Slow=0-7(0)	_	_
+516-4	PST217	516	4	<berbera>?	berbera	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=872.64	_	Slow=0-7	_	_
 517-0	PST217	517	0	o::	o	_	_	_	_	_	linguistic	_	_	_	Begin=872.64	0x2	_	_	_
 517-1	PST217	517	1	no	no	_	_	_	_	_	linguistic	_	_	_	End=873.387	_	_	_	_
 518-0	PST108	518	0	berbera?	berbera	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=873.387|End=874.04	_	_	_	_
@@ -3331,9 +3331,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1081-4	??	1081	4	solo	solo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	_	_	_
 1081-5	??	1081	5	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 1081-6	??	1081	6	#stadt	stadt	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=1467.787	_	_	_	_
-1083-0	??	1083	0	>so	so	_	_	_	_	_	linguistic	_	_	_	Begin=1468.027	_	Fast=0-2(0)	_	_
-1083-1	??	1083	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-1083-2	??	1083	2	significa<	significa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
+1083-0	??	1083	0	>so	so	_	_	_	_	_	linguistic	_	_	_	Begin=1468.027	_	Fast=0-2	_	_
+1083-1	??	1083	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+1083-2	??	1083	2	significa<	significa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
 1083-3	??	1083	3	città	città	_	_	_	_	_	linguistic	_	_	_	End=1469.387	_	_	_	_
 1084-0	PST217	1084	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1469.387	_	_	_	_
 1084-1	PST217	1084	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	End=1470.293	_	_	_	_

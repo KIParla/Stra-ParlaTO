@@ -961,8 +961,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 192-2	PST014	192	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 192-3	PST014	192	3	fai	fai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 192-4	PST014	192	4	qualsiasi	qualsiasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-192-5	PST014	192	5	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-192-6	PST014	192	6	puoi<	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+192-5	PST014	192	5	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+192-6	PST014	192	6	puoi<	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 192-7	PST014	192	7	far	far	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 192-8	PST014	192	8	qualsiasi	qualsiasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 192-9	PST014	192	9	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

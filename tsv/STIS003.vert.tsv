@@ -302,7 +302,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 89-0	PST006	89	0	#peligroso.	peligroso	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Falling	Begin=147.435|End=148.26	_	_	_	_
 90-0	PST006	90	0	e:h	eh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=149.145	0x1	_	_	_
 90-1	PST006	90	1	#yo:	yo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	1x1	_	_	_
-90-2	PST006	90	2	>è<	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-1(0)	_	_
+90-2	PST006	90	2	>è<	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-1	_	_
 90-3	PST006	90	3	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 90-4	PST006	90	4	è	è	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 90-5	PST006	90	5	arrivato	arrivato	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -334,7 +334,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 96-5	PST006	96	5	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 96-6	PST006	96	6	esxx	esxx	_	_	_	_	_	linguistic	_	_	_	End=162.974	_	_	_	_
 97-0	PST006	97	0	e:.	e	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=163.192|End=164.082	0x1	_	_	_
-98-0	PST006	98	0	#<recién>,	recién	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=WeaklyRising	Begin=164.602	_	Slow=1-7(0)	_	_
+98-0	PST006	98	0	#<recién>,	recién	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=WeaklyRising	Begin=164.602	_	Slow=0-6	_	_
 98-1	PST006	98	1	no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 98-2	PST006	98	2	lo	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 98-3	PST006	98	3	so	so	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -774,12 +774,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 201-3	PST006	201	3	e:s	es	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	0x1	_	_	0-2(74)
 201-4	PST006	201	4	muy]	muy	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-3(74)
 201-5	PST006	201	5	movida	movida	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=326.82	_	_	_	_
-203-0	PST005	203	0	#_ [>y	y	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=325.659	_	_	_	0-1(74)
-203-1	PST005	203	1	a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-1(74)
-203-2	PST005	203	2	mí	mí	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-2(74)
-203-3	PST005	203	3	no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-2(74)
-203-4	PST005	203	4	me	me	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-2(74)
-203-5	PST005	203	5	gusta<]	gusta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=326.254	_	_	_	0-5(74)
+203-0	PST005	203	0	#_ [>y	y	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=325.659	_	Fast=0-1	_	0-1(74)
+203-1	PST005	203	1	a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-1	_	0-1(74)
+203-2	PST005	203	2	mí	mí	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	0-2(74)
+203-3	PST005	203	3	no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	0-2(74)
+203-4	PST005	203	4	me	me	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	0-2(74)
+203-5	PST005	203	5	gusta<]	gusta	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=326.254	_	Fast=0-5	_	0-5(74)
 204-0	PST005	204	0	#_ muy	muy	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=326.919	_	_	_	_
 204-1	PST005	204	1	mo[vida]	movida	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=327.57	_	_	_	2-6(76)
 206-0	PST006	206	0	#_ [sí:]	sí	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=327.345	1x1	_	_	0-2(76)
@@ -835,8 +835,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 220-3	PST005	220	3	muy	muy	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 220-4	PST005	220	4	acelerada	acelerada	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=341.063	_	_	_	_
 221-0	PST200	221	0	[m:h]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=341.063|End=341.653	0x1	_	_	0-2(92)
-222-0	PST225	222	0	[>si	si	_	_	_	_	_	linguistic	_	_	_	Begin=341.063	_	Fast=0-2(0)	_	0-2(92)
-222-1	PST225	222	1	è<	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	0-1(92)
+222-0	PST225	222	0	[>si	si	_	_	_	_	_	linguistic	_	_	_	Begin=341.063	_	Fast=0-2	_	0-2(92)
+222-1	PST225	222	1	è<	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	0-1(92)
 222-2	PST225	222	2	sempre]	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(92)
 222-3	PST225	222	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 222-4	PST225	222	4	fretta	fretta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1587,8 +1587,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 399-0	PST006	399	0	#_ poco	poco	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=586.569	_	_	_	_
 399-1	PST006	399	1	levantan:	levantan	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	7x1	_	_	_
 399-2	PST006	399	2	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-399-3	PST006	399	3	>o	o	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-399-4	PST006	399	4	sea<	sea	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
+399-3	PST006	399	3	>o	o	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-1	_	_
+399-4	PST006	399	4	sea<	sea	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-3	_	_
 399-5	PST006	399	5	muy	muy	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 399-6	PST006	399	6	poco:	poco	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=589.003	3x1	_	_	_
 401-0	PST006	401	0	#_ ayudan	ayudan	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=589.127|End=589.651	_	_	_	_
@@ -1960,10 +1960,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 513-5	PST005	513	5	ver	ver	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 513-6	PST005	513	6	si	si	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	_	_	_	_
 513-7	PST005	513	7	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-513-8	PST005	513	8	>yo	yo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-513-9	PST005	513	9	te	te	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-513-10	PST005	513	10	lo	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-513-11	PST005	513	11	digo:<	digo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=728.589	3x1	_	_	_
+513-8	PST005	513	8	>yo	yo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+513-9	PST005	513	9	te	te	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+513-10	PST005	513	10	lo	lo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-2	_	_
+513-11	PST005	513	11	digo:<	digo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=728.589	3x1	Fast=0-4	_	_
 515-0	PST005	515	0	#_ en	en	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=728.86	_	_	_	_
 515-1	PST005	515	1	español.	español	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Falling	End=729.506	_	_	_	_
 516-0	PST005	516	0	#_ después	después	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=729.946	_	_	_	_
@@ -2007,8 +2007,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 526-7	PST005	526	7	no	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 526-8	PST005	526	8	cuidan	cuidan	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 526-9	PST005	526	9	mucho	mucho	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=744.106	_	_	_	_
-528-0	PST005	528	0	#_ >a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=744.796	_	_	_	_
-528-1	PST005	528	1	ver<	ver	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
+528-0	PST005	528	0	#_ >a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=744.796	_	Fast=0-1	_	_
+528-1	PST005	528	1	ver<	ver	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-3	_	_
 528-2	PST005	528	2	en	en	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 528-3	PST005	528	3	algunos	algunos	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 528-4	PST005	528	4	lados:	lados	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=746.107	4x1	_	_	_
@@ -2860,7 +2860,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 773-7	PST200	773	7	[per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(218)
 773-8	PST200	773	8	parlare	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(218)
 773-9	PST200	773	9	italiano],	italiano	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1071.661	_	_	_	0-8(218)
-774-0	PST005	774	0	[>no<	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	Begin=1070.391	_	Fast=0-2(0)	_	0-2(218)
+774-0	PST005	774	0	[>no<	no	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	Begin=1070.391	_	Fast=0-2	_	0-2(218)
 774-1	PST005	774	1	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	X(218)
 774-2	PST005	774	2	e	e	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	0-1(218)
 774-3	PST005	774	3	quello	quello	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	0-6(218)
@@ -3160,7 +3160,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 860-11	PST005	860	11	parlare:	parlare	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	6x1	_	_	_
 860-12	PST005	860	12	[#*italiano],	italiano	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE	Intonation=WeaklyRising	End=1172.965	_	_	_	0-10(240)
 861-0	PST200	861	0	[a:h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1172.34	0x1	_	_	0-2(240)
-861-1	PST200	861	1	>ah<]	ah	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(240)
+861-1	PST200	861	1	>ah<]	ah	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(240)
 861-2	PST200	861	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=1173.13	_	_	_	_
 862-0	PST005	862	0	#_ tenía	tenía	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1173.886	_	_	_	_
 862-1	PST005	862	1	varios	varios	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
@@ -3213,7 +3213,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 874-4	PST200	874	4	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 874-5	PST200	874	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 874-6	PST200	874	6	tem[po::]	tempo	_	_	_	_	_	linguistic	_	_	_	End=1195.005	4x2	_	_	3-5(245)
-875-0	PST005	875	0	[>sì<	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1194.546	_	Fast=0-2(0)	_	0-2(245)
+875-0	PST005	875	0	[>sì<	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1194.546	_	Fast=0-2	_	0-2(245)
 875-1	PST005	875	1	s]ì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(245)
 875-2	PST005	875	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1195.553	_	_	_	_
 876-0	PST200	876	0	impari	impari	_	_	_	_	_	linguistic	_	_	_	Begin=1195.587	_	_	_	_
@@ -3291,7 +3291,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 890-8	PST006	890	8	(han	han	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	0-3(0)	_
 890-9	PST006	890	9	detto)	detto	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	0-5(0)	_
 890-10	PST006	890	10	#*che:	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE	_	End=1215.469	2x1	_	_	_
-891-0	PST006	891	0	<perché:>	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1215.937	5x1	Slow=0-6(0)	_	_
+891-0	PST006	891	0	<perché:>	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1215.937	5x1	Slow=0-6	_	_
 891-1	PST006	891	1	noi,	noi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
 891-2	PST006	891	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 891-3	PST006	891	3	(stiamo)	stiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
@@ -3415,9 +3415,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 925-3	PST005	925	3	[sì	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	0-2(264)
 925-4	PST005	925	4	s~]	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1257.619	_	_	_	0-2(264)
 926-0	PST200	926	0	[però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1257.319	_	_	_	0-4(264)
-926-1	PST200	926	1	>è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	0-1(264)
-926-2	PST200	926	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(264)
-926-3	PST200	926	3	p]o'<	po'	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	0-1(264)
+926-1	PST200	926	1	>è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	0-1(264)
+926-2	PST200	926	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(264)
+926-3	PST200	926	3	p]o'<	po'	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	0-1(264)
 926-4	PST200	926	4	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 926-5	PST200	926	5	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 926-6	PST200	926	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3775,7 +3775,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1049-0	PST006	1049	0	niente	niente	_	_	_	_	_	linguistic	_	_	_	Begin=1400.586	_	_	_	_
 1049-1	PST006	1049	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1049-2	PST006	1049	2	san[no:]	sanno	_	_	_	_	_	linguistic	_	_	_	End=1401.84	4x1	_	_	3-5(293)
-1050-0	PST005	1050	0	#_ [>nada<]	nada	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1401.427|End=1401.844	_	_	_	0-4(293)
+1050-0	PST005	1050	0	#_ [>nada<]	nada	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1401.427|End=1401.844	_	Fast=0-4	_	0-4(293)
 1051-0	PST006	1051	0	prendo:	prendo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	Begin=1403.173	5x1	_	_	_
 1051-1	PST006	1051	1	i:~	i~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Interrupted=Yes	_	0x1	_	_	_
 1051-2	PST006	1051	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	ContainsVariation=Yes	_	_	_	_	_	_
@@ -4984,7 +4984,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1437-5	PST006	1437	5	andiamo:	andiamo	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	End=1859.272	6x1	_	_	_
 1438-0	PST200	1438	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1859.293	0x1	_	_	_
 1438-1	PST200	1438	1	[be:h]	beh	_	_	_	_	_	linguistic	_	_	_	End=1860.274	1x1	_	_	0-3(386)
-1439-0	PST225	1439	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1859.4	_	Fast=0-4(0)	_	0-4(386)
+1439-0	PST225	1439	0	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1859.4	_	Fast=0-4	_	0-4(386)
 1439-1	PST225	1439	1	dicono	dicono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(386)
 1439-2	PST225	1439	2	che]	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(386)
 1439-3	PST225	1439	3	vogliono	vogliono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5446,8 +5446,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1558-8	PST006	1558	8	mh	mh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 1558-9	PST006	1558	9	a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 1558-10	PST006	1558	10	figlia:	figlia	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	5x1	_	_	_
-1558-11	PST006	1558	11	>ne~	ne~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Interrupted=Yes	_	_	Fast=0-3(0)	_	_
-1558-12	PST006	1558	12	nel<	nel	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3(0)	_	_
+1558-11	PST006	1558	11	>ne~	ne~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Interrupted=Yes	_	_	Fast=0-3	_	_
+1558-12	PST006	1558	12	nel<	nel	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3	_	_
 1558-13	PST006	1558	13	$escuola:	escuola	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Nonce=Yes	_	End=2029.777	6x1	_	_	_
 1559-0	PST005	1559	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=2026.36|End=2026.669	_	_	_	0-2(418)
 1560-0	PST005	1560	0	[#*poco:]	poco	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Unsure|Language=NO_ISO_CODE	_	Begin=2027.254|End=2027.734	3x1	_	_	0-6(417)
@@ -5940,7 +5940,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1685-1	PST006	1685	1	estudiado:	estudiado	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	8x1	_	_	_
 1685-2	PST006	1685	2	e:h	eh	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	0x1	_	_	_
 1685-3	PST006	1685	3	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
-1685-4	PST006	1685	4	>es<	es	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	_	_	_	_
+1685-4	PST006	1685	4	>es<	es	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	_	_	Fast=0-2	_	_
 1685-5	PST006	1685	5	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 1685-6	PST006	1685	6	comunicación	comunicación	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 1685-7	PST006	1685	7	informática:	informática	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=2202.588	10x1	_	_	_
@@ -7107,7 +7107,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2016-8	PST200	2016	8	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2016-9	PST200	2016	9	non:	non	_	_	_	_	_	linguistic	_	_	_	End=2632.497	2x1	_	_	_
 2017-0	PST006	2017	0	i~	i~	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	Interrupted=Yes	Begin=2632.651	_	_	_	_
-2017-1	PST006	2017	1	[>io<	io	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-2(0)	_	_
+2017-1	PST006	2017	1	[>io<	io	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	PauseAfter=Yes	_	_	Fast=0-2	_	_
 2017-2	PST006	2017	2	(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	_
 2017-3	PST006	2017	3	io	io	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 2017-4	PST006	2017	4	canto:	canto	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	4x1	_	_	_
@@ -8206,7 +8206,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2317-0	PST225	2317	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2994.965	_	_	_	_
 2317-1	PST225	2317	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2317-2	PST225	2317	2	colazione	colazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-2317-3	PST225	2317	3	<sala:ta>,	salata	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	3x1	Slow=0-6(0)	_	_
+2317-3	PST225	2317	3	<sala:ta>,	salata	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	3x1	Slow=0-6	_	_
 2317-4	PST225	2317	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2317-5	PST225	2317	5	dolce?	dolce	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2997.013	_	_	_	_
 2318-0	PST225	2318	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=2997.198	_	_	_	_

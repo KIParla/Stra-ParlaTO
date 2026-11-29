@@ -245,7 +245,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 44-1	PST092	44	1	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 44-2	PST092	44	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 44-3	PST092	44	3	[qui]	qui	_	_	_	_	_	linguistic	_	_	_	End=72.24	_	_	_	0-3(12)
-45-0	PST203	45	0	[<ovvi]ame[nte>]	ovviamente	_	_	_	_	_	linguistic	_	_	_	Begin=71.99|End=73.28	_	Slow=0-10(0)	_	0-4(12),7-10(13)
+45-0	PST203	45	0	[<ovvi]ame[nte>]	ovviamente	_	_	_	_	_	linguistic	_	_	_	Begin=71.99|End=73.28	_	Slow=0-10	_	0-4(12),7-10(13)
 46-0	PST086	46	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=72.63	_	_	_	0-2(13)
 46-1	PST086	46	1	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(13)
 46-2	PST086	46	2	bene]:	bene	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	0-4(13)
@@ -516,7 +516,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 93-3	PST203	93	3	neanche	neanche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(28)
 93-4	PST203	93	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(28)
 93-5	PST203	93	5	password]	password	_	_	_	_	_	linguistic	_	_	_	End=142.663	_	_	_	0-8(28)
-94-0	PST203	94	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=143.408	_	Fast=0-6(0)	_	_
+94-0	PST203	94	0	>allora<	allora	_	_	_	_	_	linguistic	_	_	_	Begin=143.408	_	Fast=0-6	_	_
 94-1	PST203	94	1	mettiamoci	mettiamoci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 94-2	PST203	94	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 94-3	PST203	94	3	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -703,7 +703,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 133-0	PST203	133	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=199.57	_	_	_	0-2(38)
 133-1	PST203	133	1	hm]	hm	_	_	_	_	_	linguistic	_	_	_	End=199.935	_	_	_	0-2(38)
 134-0	PST203	134	0	[o::kay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=202.34|End=203.39	0x2	_	_	0-4(39)
-135-0	PST203	135	0	<perfe:t[to>]	perfetto	_	_	_	_	_	linguistic	_	_	_	Begin=203.783|End=204.95	4x1	Slow=0-8(0)	_	6-8(41)
+135-0	PST203	135	0	<perfe:t[to>]	perfetto	_	_	_	_	_	linguistic	_	_	_	Begin=203.783|End=204.95	4x1	Slow=0-8	_	6-8(41)
 136-0	PST092	136	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=204.62	_	_	_	_
 136-1	PST092	136	1	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 136-2	PST092	136	2	fa:re	fare	_	_	_	_	_	linguistic	_	_	_	End=205.57	1x1	_	_	_
@@ -878,7 +878,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 170-3	PST203	170	3	qua.	qua	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=257.14	_	_	_	_
 171-0	PST083	171	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=257.52	_	_	_	_
 171-1	PST083	171	1	poi:	poi	_	_	_	_	_	linguistic	_	_	_	End=258.26	2x1	_	_	_
-172-0	PST083	172	0	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=258.72|End=259.24	3x1	Fast=0-4(0)	_	_
+172-0	PST083	172	0	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=258.72|End=259.24	3x1	Fast=0-4	_	_
 173-0	PST083	173	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=259.45	_	_	_	_
 173-1	PST083	173	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 173-2	PST083	173	2	parla:	parla	_	_	_	_	_	linguistic	_	_	_	End=260.89	4x1	_	_	_
@@ -1015,7 +1015,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 197-0	PST092	197	0	no:n	non	_	_	_	_	_	linguistic	_	_	_	Begin=299.804	1x1	_	_	_
 197-1	PST092	197	1	costrittivo	costrittivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 197-2	PST092	197	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=301.034	_	_	_	_
-198-0	PST203	198	0	<a:llo:ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=301.34|End=302.6	0x1,3x1	Slow=0-6(0)	_	_
+198-0	PST203	198	0	<a:llo:ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=301.34|End=302.6	0x1,3x1	Slow=0-6	_	_
 199-0	PST203	199	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=302.685	_	_	_	_
 199-1	PST203	199	1	gusto	gusto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 199-2	PST203	199	2	mio,	mio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=303.997	_	_	_	_
@@ -1027,7 +1027,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 201-0	PST203	201	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=305.82	_	_	_	_
 201-1	PST203	201	1	realtà.	realtà	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=306.53	_	_	_	_
 202-0	PST087	202	0	perché::?	perché	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=306.64|End=307.4	5x2	_	_	_
-203-0	PST203	203	0	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	Begin=307.83	_	Slow=0-6(0)	_	_
+203-0	PST203	203	0	<perché>	perché	_	_	_	_	_	linguistic	_	_	_	Begin=307.83	_	Slow=0-6	_	_
 203-1	PST203	203	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 203-2	PST203	203	2	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 203-3	PST203	203	3	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1125,7 +1125,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 219-10	PST083	219	10	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 219-11	PST083	219	11	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 219-12	PST083	219	12	esem~	esem~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-219-13	PST083	219	13	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	End=332.817	3x1	Fast=0-4(0)	_	_
+219-13	PST083	219	13	>cioè:<	cioè	_	_	_	_	_	linguistic	_	_	_	End=332.817	3x1	Fast=0-4	_	_
 220-0	PST083	220	0	anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=333.21	_	_	_	_
 220-1	PST083	220	1	[perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(69)
 220-2	PST083	220	2	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(69)
@@ -1223,7 +1223,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 228-1	PST087	228	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(479)
 228-2	PST087	228	2	ti~	ti~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-3(479)
 228-3	PST087	228	3	tipo:]	tipo	_	_	_	_	_	linguistic	_	_	_	End=353.44	3x1	_	_	0-4(479)
-229-0	PST203	229	0	[>quindi<]	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=352.07|End=352.62	_	Fast=0-6(0)	_	0-6(479)
+229-0	PST203	229	0	[>quindi<]	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=352.07|End=352.62	_	Fast=0-6	_	0-6(479)
 230-0	PST087	230	0	[e:cco	ecco	_	_	_	_	_	linguistic	_	_	_	Begin=357.41	0x1	_	_	0-4(480)
 230-1	PST087	230	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(480)
 230-2	PST087	230	2	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(480)
@@ -1793,8 +1793,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 338-2	PST092	338	2	subito::	subito	_	_	_	_	_	linguistic	_	_	_	End=521.83	5x2	_	_	_
 339-0	PST092	339	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=522.28	_	_	_	_
 339-1	PST092	339	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	End=523.18	_	_	_	_
-340-0	PST203	340	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=523.18	_	Slow=0-1(0)	_	_
-340-1	PST203	340	1	partiamo>	partiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
+340-0	PST203	340	0	<e	e	_	_	_	_	_	linguistic	_	_	_	Begin=523.18	_	Slow=0-1	_	_
+340-1	PST203	340	1	partiamo>	partiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
 340-2	PST203	340	2	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 340-3	PST203	340	3	que[sta	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-6(100)
 340-4	PST203	340	4	magari]	magari	_	_	_	_	_	linguistic	_	_	_	End=525.682	_	_	_	0-6(100)
@@ -1829,9 +1829,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 346-5	PST087	346	5	possiamo::	possiamo	_	_	_	_	_	linguistic	_	_	_	End=534.13	7x2	_	_	_
 347-0	PST087	347	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=534.18	_	_	_	_
 347-1	PST087	347	1	era:	era	_	_	_	_	_	linguistic	_	_	_	End=534.88	2x1	_	_	_
-348-0	PST087	348	0	>c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=535.2	_	Fast=0-2(0)	_	_
-348-1	PST087	348	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-348-2	PST087	348	2	proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+348-0	PST087	348	0	>c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=535.2	_	Fast=0-2	_	_
+348-1	PST087	348	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+348-2	PST087	348	2	proprio<	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 348-3	PST087	348	3	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-4	PST087	348	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 348-5	PST087	348	5	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1859,7 +1859,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 351-2	PST203	351	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 351-3	PST203	351	3	sen~	sen~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 351-4	PST203	351	4	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-351-5	PST203	351	5	<ingresso>	ingresso	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
+351-5	PST203	351	5	<ingresso>	ingresso	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8	_	_
 351-6	PST203	351	6	[benissimo]	benissimo	_	_	_	_	_	linguistic	_	_	_	End=546.75	_	_	_	0-9(103)
 352-0	PST087	352	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=545.861	_	_	_	0-2(103)
 352-1	PST087	352	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(103)
@@ -2349,7 +2349,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 474-1	PST203	474	1	a	a	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	_
 474-2	PST203	474	2	#doamna	doamna	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 474-3	PST203	474	3	@ecaterina,	@ecaterina	_	_	_	_	_	anonymized	_	ContainsVariation=Yes	Intonation=WeaklyRising|Anonymized=Yes	End=713.24	_	_	_	_
-476-0	PST203	476	0	<intervista>	intervista	_	_	_	_	_	linguistic	_	_	_	Begin=713.61	_	Slow=0-10(0)	_	_
+476-0	PST203	476	0	<intervista>	intervista	_	_	_	_	_	linguistic	_	_	_	Begin=713.61	_	Slow=0-10	_	_
 476-1	PST203	476	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 476-2	PST203	476	2	lui,	lui	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=715.316	_	_	_	_
 477-0	PST087	477	0	[fai	fai	_	_	_	_	_	linguistic	_	_	_	Begin=715.36	_	_	_	0-3(133)
@@ -2510,7 +2510,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 504-0	PST092	504	0	[e::]	e	_	_	_	_	_	linguistic	_	_	_	Begin=746.35|End=746.97	0x2	_	_	0-1(142)
 505-0	PST092	505	0	[°s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=749.195	_	_	_	0-2(143)
 505-1	PST092	505	1	sì:]	sì	_	_	_	_	_	linguistic	_	_	_	End=750.225	1x1	_	_	0-2(143)
-506-0	PST092	506	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=752.46	_	Fast=0-4(0)	_	_
+506-0	PST092	506	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=752.46	_	Fast=0-4	_	_
 506-1	PST092	506	1	@noemi	@noemi	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
 506-2	PST092	506	2	[vieni	vieni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(144)
 506-3	PST092	506	3	qua]	qua	_	_	_	_	_	linguistic	_	_	_	End=753.83	_	_	_	0-3(144)
@@ -2727,9 +2727,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 558-3	PST085	558	3	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 558-4	PST085	558	4	battere	battere	_	_	_	_	_	linguistic	_	_	_	End=814.393	_	_	_	_
 559-0	PST085	559	0	[no:::]	no	_	_	_	_	_	linguistic	_	_	_	Begin=814.92|End=815.779	1x3	_	_	0-2(165)
-560-0	PST092	560	0	[>che	che	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=814.92	_	Fast=0-3(0)	_	0-3(165)
-560-1	PST092	560	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(165)
-560-2	PST092	560	2	pure<]	pure	_	_	_	_	_	linguistic	_	_	_	End=815.64	_	Fast=0-4(0)	_	0-4(165)
+560-0	PST092	560	0	[>che	che	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=814.92	_	Fast=0-3	_	0-3(165)
+560-1	PST092	560	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(165)
+560-2	PST092	560	2	pure<]	pure	_	_	_	_	_	linguistic	_	_	_	End=815.64	_	Fast=0-4	_	0-4(165)
 561-0	PST085	561	0	#_ ce	ce	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=815.86	_	_	_	_
 561-1	PST085	561	1	mă	mă	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 561-2	PST085	561	2	atingi	atingi	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
@@ -2960,7 +2960,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 621-9	PST211	621	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 621-10	PST211	621	10	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 621-11	PST211	621	11	chiesto::	chiesto	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
-621-12	PST211	621	12	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+621-12	PST211	621	12	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 621-13	PST211	621	13	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 621-14	PST211	621	14	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 621-15	PST211	621	15	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2985,7 +2985,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 626-0	PST083	626	0	[quindi:]	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=917.428|End=918.188	5x1	_	_	0-6(182)
 627-0	PST083	627	0	qua:	qua	_	_	_	_	_	linguistic	_	_	_	Begin=918.573	2x1	_	_	_
 627-1	PST083	627	1	scrivo:	scrivo	_	_	_	_	_	linguistic	_	_	_	End=919.843	5x1	_	_	_
-628-0	PST083	628	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=920.43	_	Fast=0-4(0)	_	_
+628-0	PST083	628	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=920.43	_	Fast=0-4	_	_
 628-1	PST083	628	1	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 628-2	PST083	628	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 628-3	PST083	628	3	[scriv~]	scriv~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=921.52	_	_	_	0-6(183)
@@ -3094,9 +3094,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 655-1	PST092	655	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-2	PST092	655	2	[avevo	avevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(194)
 655-3	PST092	655	3	capito]	capito	_	_	_	_	_	linguistic	_	_	_	End=975.93	_	_	_	0-6(194)
-656-0	PST203	656	0	<[a::llo]ra	allora	_	_	_	_	_	linguistic	_	_	_	Begin=974.94	0x2	Slow=0-6(0)	_	0-4(194)
-656-1	PST203	656	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-656-2	PST203	656	2	ma:nca>	manca	_	_	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5(0)	_	_
+656-0	PST203	656	0	<[a::llo]ra	allora	_	_	_	_	_	linguistic	_	_	_	Begin=974.94	0x2	Slow=0-6	_	0-4(194)
+656-1	PST203	656	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2	_	_
+656-2	PST203	656	2	ma:nca>	manca	_	_	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5	_	_
 656-3	PST203	656	3	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 656-4	PST203	656	4	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 656-5	PST203	656	5	infilare	infilare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3474,7 +3474,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 728-1	PST092	728	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(217)
 728-2	PST092	728	2	quando]	quando	_	_	_	_	_	linguistic	_	_	_	End=1089.17	_	_	_	0-6(217)
 729-0	PST083	729	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1090.47|End=1091.09	_	_	_	_
-730-0	PST203	730	0	<allo:ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1091.29|End=1092.66	3x1	Slow=0-6(0)	_	_
+730-0	PST203	730	0	<allo:ra>	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1091.29|End=1092.66	3x1	Slow=0-6	_	_
 731-0	PST083	731	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1092.5	_	_	_	_
 731-1	PST083	731	1	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 731-2	PST083	731	2	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3600,9 +3600,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 743-6	PST211	743	6	eri	eri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 743-7	PST211	743	7	@eleonora	@eleonora	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
 743-8	PST211	743	8	lì	lì	_	_	_	_	_	linguistic	_	_	_	End=1117.558	_	_	_	_
-744-0	PST092	744	0	>non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1115.38	_	Fast=0-3(0)	_	_
-744-1	PST092	744	1	possiamo	possiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
-744-2	PST092	744	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=1116.26	_	Fast=0-4(0)	_	_
+744-0	PST092	744	0	>non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1115.38	_	Fast=0-3	_	_
+744-1	PST092	744	1	possiamo	possiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
+744-2	PST092	744	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=1116.26	_	Fast=0-4	_	_
 745-0	PST087	745	0	a:h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1117.769	0x1	_	_	_
 745-1	PST087	745	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 745-2	PST087	745	2	[@eleonora:]	@eleonora	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1119.209	8x1	_	_	0-9(229)
@@ -3963,7 +3963,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 809-3	PST083	809	3	professore]	professore	_	_	_	_	_	linguistic	_	_	_	End=1234.83	_	_	_	0-10(249)
 810-0	PST092	810	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1233.18	_	_	_	_
 810-1	PST092	810	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-810-2	PST092	810	2	>parole<	parole	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+810-2	PST092	810	2	>parole<	parole	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 810-3	PST092	810	3	[ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(250)
 810-4	PST092	810	4	sì:	sì	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(250)
 810-5	PST092	810	5	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-2(250)
@@ -4171,9 +4171,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 843-12	PST087	843	12	suite	suite	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-13	PST087	843	13	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-14	PST087	843	14	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-843-15	PST087	843	15	>ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-843-16	PST087	843	16	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
-843-17	PST087	843	17	abbiamo<	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+843-15	PST087	843	15	>ce	ce	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+843-16	PST087	843	16	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2	_	_
+843-17	PST087	843	17	abbiamo<	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 843-18	PST087	843	18	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 843-19	PST087	843	19	poi:	poi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	2x1	_	_	_
 843-20	PST087	843	20	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -4835,12 +4835,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 948-2	PST087	948	2	mettere	mettere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 948-3	PST087	948	3	a:ltro	altro	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 948-4	PST087	948	4	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1511.65	_	_	_	_
-949-0	PST087	949	0	>che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1512.87	_	Fast=0-3(0)	_	_
-949-1	PST087	949	1	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-949-2	PST087	949	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-949-3	PST087	949	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-949-4	PST087	949	4	ri[cordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	2-7(294)
-949-5	PST087	949	5	(bene)]<	bene	_	_	_	_	_	linguistic	_	_	_	End=1513.849	_	Fast=0-4(0)	0-4(0)	0-4(294)
+949-0	PST087	949	0	>che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1512.87	_	Fast=0-3	_	_
+949-1	PST087	949	1	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+949-2	PST087	949	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+949-3	PST087	949	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+949-4	PST087	949	4	ri[cordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	2-7(294)
+949-5	PST087	949	5	(bene)]<	bene	_	_	_	_	_	linguistic	_	_	_	End=1513.849	_	Fast=0-4	0-4(0)	0-4(294)
 950-0	PST211	950	0	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1513.434	_	_	_	0-4(?)
 950-1	PST211	950	1	doveva]mo	dovevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(?)
 950-2	PST211	950	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5123,7 +5123,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1003-0	PST087	1003	0	#centru	centru	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=1581.16|End=1581.848	_	_	_	_
 1005-0	PST092	1005	0	no:::	no	_	_	_	_	_	linguistic	_	_	_	Begin=1582.01	1x3	_	_	_
 1005-1	PST092	1005	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1005-2	PST092	1005	2	>titolo<	titolo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+1005-2	PST092	1005	2	>titolo<	titolo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 1005-3	PST092	1005	3	deve	deve	_	_	_	_	_	linguistic	_	_	_	End=1583.97	_	_	_	_
 1006-0	PST211	1006	0	centro	centro	_	_	_	_	_	linguistic	_	_	_	Begin=1584.04	_	_	_	_
 1006-1	PST211	1006	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5803,8 +5803,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1137-4	PST092	1137	4	fo:to	foto	_	_	_	_	_	linguistic	_	_	_	End=1782.61	1x1	_	_	_
 1138-0	PST083	1138	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1782.9	_	_	_	_
 1138-1	PST083	1138	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1138-2	PST083	1138	2	(>si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	0-2(0)	_
-1138-3	PST083	1138	3	scrive<)	scrive	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	0-6(0)	_
+1138-2	PST083	1138	2	(>si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	0-2(0)	_
+1138-3	PST083	1138	3	scrive<)	scrive	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	0-6(0)	_
 1138-4	PST083	1138	4	attacca:to	attaccato	_	_	_	_	_	linguistic	_	_	_	End=1784.32	6x1	_	_	_
 1139-0	PST083	1139	0	hai	hai	_	_	_	_	_	linguistic	_	_	_	Begin=1784.66	_	_	_	_
 1139-1	PST083	1139	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	_
@@ -6423,7 +6423,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1267-8	PST086	1267	8	conosci	conosci	_	_	_	_	_	linguistic	_	_	_	End=1997.386	_	_	_	_
 1268-0	PST085	1268	0	bah	bah	_	_	_	_	_	linguistic	_	_	_	Begin=1997.46|End=1998.14	_	_	_	_
 1269-0	PST086	1269	0	laura	laura	_	_	_	_	_	linguistic	_	_	_	Begin=1998.14	_	_	_	_
-1269-1	PST086	1269	1	<o::lteanu>	olteanu	_	_	_	_	_	linguistic	_	_	_	End=2000.756	0x2	Slow=0-7(0)	_	_
+1269-1	PST086	1269	1	<o::lteanu>	olteanu	_	_	_	_	_	linguistic	_	_	_	End=2000.756	0x2	Slow=0-7	_	_
 1270-0	PST092	1270	0	((canticchia))	((canticchia))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1999.72|End=2001.84	_	_	_	_
 1271-0	PST087	1271	0	basta	basta	_	_	_	_	_	linguistic	_	_	_	Begin=2001.9	_	_	_	_
 1271-1	PST087	1271	1	@ilaria:	@ilaria	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=2003.21	6x1	_	_	_
@@ -6637,12 +6637,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1331-3	PST083	1331	3	#dorul]	dorul	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-6(397)
 1331-4	PST083	1331	4	#de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
 1331-5	PST083	1331	5	#acasă	acasă	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=2084.747	_	_	_	_
-1333-0	PST085	1333	0	[>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2083.0	_	Fast=0-2(0)	_	0-2(397)
-1333-1	PST085	1333	1	sento	sento	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	0-5(397)
-1333-2	PST085	1333	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(397)
-1333-3	PST085	1333	3	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(397)
-1333-4	PST085	1333	4	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	0-5(397)
-1333-5	PST085	1333	5	vita<]	vita	_	_	_	_	_	linguistic	_	_	_	End=2084.32	_	Fast=0-4(0)	_	0-4(397)
+1333-0	PST085	1333	0	[>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2083.0	_	Fast=0-2	_	0-2(397)
+1333-1	PST085	1333	1	sento	sento	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	0-5(397)
+1333-2	PST085	1333	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	0-4(397)
+1333-3	PST085	1333	3	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(397)
+1333-4	PST085	1333	4	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	0-5(397)
+1333-5	PST085	1333	5	vita<]	vita	_	_	_	_	_	linguistic	_	_	_	End=2084.32	_	Fast=0-4	_	0-4(397)
 1334-0	PST087	1334	0	#dorul	dorul	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=2084.759	_	_	_	_
 1334-1	PST087	1334	1	[#de	de	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-3(398)
 1334-2	PST087	1334	2	#acasă]	acasă	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=2085.666	_	_	_	0-6(398)
@@ -7071,7 +7071,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1422-0	PST083	1422	0	s:e	se	_	_	_	_	_	linguistic	_	_	_	Begin=2222.5699999999997	0x1	_	_	_
 1422-1	PST083	1422	1	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1422-2	PST083	1422	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1422-3	PST083	1422	3	qual<che>	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=4-7(0)	_	_
+1422-3	PST083	1422	3	qual<che>	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=4-7	_	_
 1422-4	PST083	1422	4	mo:do	modo	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 1422-5	PST083	1422	5	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1422-6	PST083	1422	6	forse	forse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
