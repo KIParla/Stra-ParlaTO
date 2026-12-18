@@ -1,13 +1,5 @@
 [
   {
-    "tu_id": "3",
-    "speaker": "PST060_trad",
-    "start": "3.140",
-    "end": "3.590",
-    "parent_tu_id": "2",
-    "text": ""
-  },
-  {
     "tu_id": "332",
     "speaker": "PST060_trad",
     "start": "719.520",

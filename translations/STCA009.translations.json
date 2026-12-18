@@ -8,14 +8,6 @@
     "text": "mi ricordo cioè ce l'ho in mente quando mi sono trasferita quando ho dovuto imparare una nuova lingua grazie a dio sono riuscita a impararla sin da subito"
   },
   {
-    "tu_id": "174",
-    "speaker": "PST145_trad",
-    "start": "354.526",
-    "end": "356.627",
-    "parent_tu_id": "173",
-    "text": ""
-  },
-  {
     "tu_id": "178",
     "speaker": "PST145_trad",
     "start": "361.430",
@@ -176,14 +168,6 @@
     "text": "pentola"
   },
   {
-    "tu_id": "801",
-    "speaker": "PST145_trad",
-    "start": "1702.649",
-    "end": "1704.665",
-    "parent_tu_id": "800",
-    "text": ""
-  },
-  {
     "tu_id": "807",
     "speaker": "PST145_trad",
     "start": "1712.253",
@@ -238,22 +222,6 @@
     "end": "2381.048",
     "parent_tu_id": "1184",
     "text": "meschino (poverino)"
-  },
-  {
-    "tu_id": "1187",
-    "speaker": "PST145_trad",
-    "start": "2381.398",
-    "end": "2382.542",
-    "parent_tu_id": "1186",
-    "text": ""
-  },
-  {
-    "tu_id": "1192",
-    "speaker": "PST145_trad",
-    "start": "2385.369",
-    "end": "2387.280",
-    "parent_tu_id": "1191",
-    "text": ""
   },
   {
     "tu_id": "1195",
@@ -632,22 +600,6 @@
     "text": "lui mangia"
   },
   {
-    "tu_id": "1976",
-    "speaker": "PST222_trad",
-    "start": "3810.298",
-    "end": "3812.811",
-    "parent_tu_id": "1975",
-    "text": ""
-  },
-  {
-    "tu_id": "1980",
-    "speaker": "PST222_trad",
-    "start": "3814.264",
-    "end": "3816.372",
-    "parent_tu_id": "1979",
-    "text": ""
-  },
-  {
     "tu_id": "1984",
     "speaker": "PST222_trad",
     "start": "3821.497",
@@ -694,14 +646,6 @@
     "end": "3851.853",
     "parent_tu_id": "2001",
     "text": "grazie a dio perché se no sarebbe veramente un problema"
-  },
-  {
-    "tu_id": "2004",
-    "speaker": "PST145_trad",
-    "start": "3852.909",
-    "end": "3854.487",
-    "parent_tu_id": "2003",
-    "text": ""
   },
   {
     "tu_id": "2188",

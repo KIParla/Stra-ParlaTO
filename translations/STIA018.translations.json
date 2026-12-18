@@ -1,21 +1,5 @@
 [
   {
-    "tu_id": "162",
-    "speaker": "PST095_trad",
-    "start": "694.150",
-    "end": "701.290",
-    "parent_tu_id": "161",
-    "text": ""
-  },
-  {
-    "tu_id": "412",
-    "speaker": "PST095_trad",
-    "start": "1648.220",
-    "end": "1653.680",
-    "parent_tu_id": "411",
-    "text": ""
-  },
-  {
     "tu_id": "449",
     "speaker": "PST095_trad",
     "start": "1735.680",

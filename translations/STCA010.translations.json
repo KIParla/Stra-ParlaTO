@@ -304,14 +304,6 @@
     "text": "io parlo solo il dialetto marocchino"
   },
   {
-    "tu_id": "770",
-    "speaker": "PST222_trad",
-    "start": "1104.272",
-    "end": "1109.920",
-    "parent_tu_id": "769",
-    "text": ""
-  },
-  {
     "tu_id": "771",
     "speaker": "PST149_trad",
     "start": "1104.272",
@@ -360,14 +352,6 @@
     "text": "preghiera del venerdì"
   },
   {
-    "tu_id": "880",
-    "speaker": "PST147_trad",
-    "start": "1255.860",
-    "end": "1258.930",
-    "parent_tu_id": "879",
-    "text": ""
-  },
-  {
     "tu_id": "883",
     "speaker": "PST147_trad",
     "start": "1263.140",
@@ -382,14 +366,6 @@
     "end": "1267.359",
     "parent_tu_id": "884",
     "text": "quindi il giorno del venerdì"
-  },
-  {
-    "tu_id": "893",
-    "speaker": "PST147_trad",
-    "start": "1282.215",
-    "end": "1286.610",
-    "parent_tu_id": "891",
-    "text": ""
   },
   {
     "tu_id": "895",
@@ -454,14 +430,6 @@
     "end": "1308.590",
     "parent_tu_id": "912",
     "text": "mi piace di più alle verdure mi piace tajine cioè propri[o::]"
-  },
-  {
-    "tu_id": "915",
-    "speaker": "PST148_trad",
-    "start": "1308.270",
-    "end": "1311.231",
-    "parent_tu_id": "914",
-    "text": ""
   },
   {
     "tu_id": "951",
@@ -592,14 +560,6 @@
     "text": "il zucchine"
   },
   {
-    "tu_id": "1428",
-    "speaker": "PST148_trad",
-    "start": "2096.980",
-    "end": "2099.281",
-    "parent_tu_id": "1427",
-    "text": ""
-  },
-  {
     "tu_id": "1430",
     "speaker": "PST149_trad",
     "start": "2098.390",
@@ -624,22 +584,6 @@
     "text": "eh quella moschea moschea omar"
   },
   {
-    "tu_id": "1555",
-    "speaker": "PST148_trad",
-    "start": "2299.715",
-    "end": "2301.702",
-    "parent_tu_id": "1554",
-    "text": ""
-  },
-  {
-    "tu_id": "1558",
-    "speaker": "PST222_trad",
-    "start": "2301.795",
-    "end": "2303.175",
-    "parent_tu_id": "1557",
-    "text": ""
-  },
-  {
     "tu_id": "1580",
     "speaker": "PST222_trad",
     "start": "2331.490",
@@ -656,36 +600,12 @@
     "text": "sì sì ho vissuto più qui che in marocco non ho la mentalità dei marocchini"
   },
   {
-    "tu_id": "1740",
-    "speaker": "PST149_trad",
-    "start": "2534.020",
-    "end": "2534.490",
-    "parent_tu_id": "1739",
-    "text": ""
-  },
-  {
     "tu_id": "1756",
     "speaker": "PST149_trad",
     "start": "2554.620",
     "end": "2558.020",
     "parent_tu_id": "1755",
     "text": "sono diversi dai marocchini che invece abitano in marocco"
-  },
-  {
-    "tu_id": "1758",
-    "speaker": "PST147_trad",
-    "start": "2557.350",
-    "end": "2557.820",
-    "parent_tu_id": "1757",
-    "text": ""
-  },
-  {
-    "tu_id": "1920",
-    "speaker": "PST148_trad",
-    "start": "2769.585",
-    "end": "2770.295",
-    "parent_tu_id": "1919",
-    "text": ""
   },
   {
     "tu_id": "2028",
@@ -768,22 +688,6 @@
     "text": "il paese"
   },
   {
-    "tu_id": "2201",
-    "speaker": "PST147_trad",
-    "start": "3131.525",
-    "end": "3132.615",
-    "parent_tu_id": "2200",
-    "text": ""
-  },
-  {
-    "tu_id": "2318",
-    "speaker": "PST148_trad",
-    "start": "3302.480",
-    "end": "3304.540",
-    "parent_tu_id": "2317",
-    "text": ""
-  },
-  {
     "tu_id": "2334",
     "speaker": "PST147_trad",
     "start": "3326.230",
@@ -800,28 +704,12 @@
     "text": "xx mio fratello, mio fratello"
   },
   {
-    "tu_id": "2393",
-    "speaker": "PST147_trad",
-    "start": "3385.180",
-    "end": "3387.720",
-    "parent_tu_id": "2392",
-    "text": ""
-  },
-  {
     "tu_id": "2396",
     "speaker": "PST148_trad",
     "start": "3386.230",
     "end": "3386.960",
     "parent_tu_id": "2395",
     "text": "[(umano)]?]"
-  },
-  {
-    "tu_id": "2499",
-    "speaker": "PST222_trad",
-    "start": "3547.440",
-    "end": "3549.310",
-    "parent_tu_id": "2498",
-    "text": ""
   },
   {
     "tu_id": "2503",
