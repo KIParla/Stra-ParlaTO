@@ -256,22 +256,6 @@
     "text": "che traduco"
   },
   {
-    "tu_id": "875",
-    "speaker": "PST092_trad",
-    "start": "2076.045",
-    "end": "2078.505",
-    "parent_tu_id": "874",
-    "text": ""
-  },
-  {
-    "tu_id": "877",
-    "speaker": "PST092_trad",
-    "start": "2078.550",
-    "end": "2082.363",
-    "parent_tu_id": "876",
-    "text": ""
-  },
-  {
     "tu_id": "924",
     "speaker": "PST211_trad",
     "start": "2175.375",
