@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.1.0 (2026-12-20)
+
+### Highlights
+- Resolved split-word continuations (`Continues=<token_id>`, 11 cases) and cross-speaker co-completions (`CoCompletes=<token_id>`, 3 cases), and updated the CSVW schema (`csv-metadata.json`).
+- Normalized `'sta` -> `sta` across 2 conversations (STIA007, STIA020).
+- Moved changelog to `CHANGELOG.md` and removed legacy Antora docs.
+- Regenerated affected layered EAF and linear files.
+
 ## v3.0.0 (2026-11-29)
 
 ### Breaking schema change (v2 `.vert.tsv`, 22 columns)
